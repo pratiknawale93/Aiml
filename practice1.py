@@ -51,3 +51,18 @@ else:
     print("Earnings per share cannot be zero. P/E ratio is undefined.")
 
 
+
+
+
+
+
+function multiply(num1, num2) {
+  const result = num1 * num2;
+  return result;
+}
+
+// Calling the function
+const output = multiply(4, 5); 
+console.log(output);
+
+
