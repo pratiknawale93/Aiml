@@ -7,7 +7,7 @@ if(age<13):
 elif (age>=13 and age<18):
     print("You are Teenager")  
 else:
-    print("You are Adult")'''
+    print("You are Adults")'''
 
 
  # Authentication Code 
