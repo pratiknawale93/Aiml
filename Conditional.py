@@ -5,7 +5,7 @@
 if(age<13):
     print("You are Child")
 elif (age>=13 and age<18):
-    print("You are Teenager")  
+    print("You are Teenagers")  
 else:
     print("You are Adults")'''
 
