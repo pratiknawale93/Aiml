@@ -21,7 +21,7 @@ for var in point:
 
 '''marks=(10,20,20,40,20,80)
 
-print("The elements of Tuple : ",marks)
+print("The element of Tuple : ",marks)
 
 print("The length od tuple : ",len(marks))
 
