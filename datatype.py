@@ -158,6 +158,8 @@ tickers.append("NVDA")
 print("Updated List:", tickers)
 
 
+country=["japan", "India","china","korea","usa"]
+print(country[1:])
 
 
 
