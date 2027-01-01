@@ -86,3 +86,6 @@ print("The simple intest will be ", SI)
 name=input("Enter your name")
 print(f"my name is {name} and i the son of ramdas nawale  ")
 
+age=input("enter your name ")
+print(f"my age is {age} and i am eligible to vote for the 2026 election")
+
